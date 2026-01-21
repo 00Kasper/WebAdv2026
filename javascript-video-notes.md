@@ -332,7 +332,6 @@ npm init -y
 
 # asennetaan paketti
 npm install lodash
-Write your notes here.
 
 ## Video 50
 Seuraava steppi on tehdä oikeita projekteja.
